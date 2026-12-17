@@ -1,0 +1,32 @@
+name: Apply CAU-Inspired Theme
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/apply-cau-theme.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update-site:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Apply visual theme
+        run: python scripts/apply_cau_theme.py
+
+      - name: Commit and push themed pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html linkedin.html computer-vision-course.html favicon.svg README.md
+          if git diff --cached --quiet; then
+            echo "No theme changes were required."
+          else
+            git commit -m "Apply Clark Atlanta University-inspired theme"
+            git push
+          fi
