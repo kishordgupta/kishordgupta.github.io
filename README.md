@@ -11,3 +11,8 @@ The page consolidates the substantive information published on [kishordgupta.com
 - `.nojekyll` — publishes the repository as a plain static site
 
 The website has no analytics, advertising, cookies, or external JavaScript dependencies.
+
+
+## Visual theme
+
+The site uses a Clark Atlanta University-inspired visual system based on the official PMS 186 red (`#C8102E`), dark gray (`#333F48`), black, Baskerville, and Gill Sans. It is a personal faculty website and does not reproduce the official university logo or seal.

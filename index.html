@@ -6,7 +6,7 @@
   <title>Dr. Kishor Datta Gupta | Clark Atlanta University</title>
   <meta name="description" content="Academic profile of Dr. Kishor Datta Gupta, Assistant Professor at Clark Atlanta University, with education, research experience, grants, ongoing projects, publications, teaching, service, and student opportunities.">
   <meta name="author" content="Kishor Datta Gupta">
-  <meta name="theme-color" content="#091528">
+  <meta name="theme-color" content="#C8102E">
   <link rel="canonical" href="https://kishordgupta.github.io/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -341,9 +341,253 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
     }
+  
+
+    /* CAU_BRAND_THEME_V1 */
+    :root {
+      --bg: #f4f4f2;
+      --surface: #ffffff;
+      --surface-soft: #eceeed;
+      --text: #171717;
+      --muted: #5c6267;
+      --line: #d4d6d7;
+      --navy: #000000;
+      --navy-2: #333F48;
+      --accent: #C8102E;
+      --accent-soft: #f9e7ea;
+      --teal: #333F48;
+      --shadow: 0 14px 34px rgba(0, 0, 0, .10);
+      --radius: 3px;
+    }
+
+    body {
+      color: var(--text);
+      background: var(--bg);
+      font-family: "Gill Sans", "Gill Sans MT", Calibri, Arial, sans-serif;
+    }
+    h1, h2, h3, .brand-mark, .grant-card::before, .project-number, .book-title {
+      font-family: Baskerville, "Baskerville Old Face", "Palatino Linotype", Georgia, serif;
+    }
+    .cau-utility {
+      color: #fff;
+      background: var(--accent);
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .11em;
+      text-transform: uppercase;
+    }
+    .cau-utility .container {
+      min-height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .cau-utility a { color: #fff; text-decoration: none; }
+    .cau-utility a:hover, .cau-utility a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+
+    header {
+      background: rgba(0, 0, 0, .97);
+      border-top: 0;
+      border-bottom: 1px solid #4c4c4c;
+      backdrop-filter: blur(14px);
+    }
+    .nav-wrap { min-height: 78px; }
+    .brand { letter-spacing: .01em; }
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      color: #fff;
+      background: var(--accent);
+      border: 2px solid #fff;
+      border-radius: 0;
+      box-shadow: 6px 6px 0 #333F48;
+      font-weight: 700;
+    }
+    .brand small { color: #d6d8d9; }
+    nav a {
+      color: #fff;
+      border-radius: 0;
+      letter-spacing: .025em;
+    }
+    nav a:hover, nav a:focus-visible {
+      color: #fff;
+      background: var(--accent);
+    }
+    .menu-btn {
+      color: #fff;
+      background: transparent;
+      border: 1px solid #fff;
+      border-radius: 0;
+    }
+
+    .hero {
+      color: #fff;
+      background: linear-gradient(112deg, #000 0%, #000 59%, #333F48 59%, #333F48 100%);
+      border-bottom: 8px solid var(--accent);
+      padding: 96px 0 88px;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 11%;
+      width: 150px;
+      height: 100%;
+      background: rgba(200, 16, 46, .23);
+      transform: skewX(-12deg);
+      transform-origin: top;
+      pointer-events: none;
+    }
+    .hero::after {
+      opacity: .22;
+      background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .eyebrow {
+      width: fit-content;
+      margin-bottom: 22px;
+      padding: 8px 12px;
+      color: #fff;
+      background: var(--accent);
+      letter-spacing: .12em;
+    }
+    .eyebrow::before { display: none; }
+    h1 { font-weight: 700; letter-spacing: -.02em; }
+    .hero-location, .hero-copy { color: #e2e4e5; }
+    .btn {
+      border-radius: 0;
+      font-size: .82rem;
+      letter-spacing: .055em;
+      text-transform: uppercase;
+    }
+    .btn-primary { color: #fff; background: var(--accent); }
+    .btn-primary:hover { background: #9f0d25; }
+    .btn-secondary { color: #fff; border-color: #fff; background: transparent; }
+    .btn-secondary:hover { background: #333F48; }
+    .hero-panel {
+      color: #000;
+      background: rgba(255,255,255,.98);
+      border: 0;
+      border-top: 10px solid var(--accent);
+      border-radius: 0;
+      box-shadow: 18px 18px 0 rgba(0,0,0,.28);
+      backdrop-filter: none;
+    }
+    .hero-portrait {
+      border: 5px solid var(--accent);
+      border-radius: 0;
+      box-shadow: 10px 10px 0 #333F48;
+    }
+    .hero-panel h2 { color: #000; font-family: Baskerville, "Baskerville Old Face", Georgia, serif; }
+    .focus-item { color: #333F48; }
+    .focus-item::before {
+      background: var(--accent);
+      border-radius: 0;
+      box-shadow: none;
+    }
+    .mini-stat {
+      border-top: 4px solid var(--accent);
+      border-radius: 0;
+      background: #333F48;
+    }
+    .mini-stat span { color: #e2e4e5; }
+
+    main section { border-bottom: 1px solid var(--line); }
+    main section:nth-child(even) { background: #fff; }
+    .section-head { position: relative; padding-top: 19px; }
+    .section-head::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 82px;
+      height: 6px;
+      background: var(--accent);
+    }
+    .kicker { color: var(--accent); }
+    h2 { color: #000; font-weight: 700; }
+    .card,
+    .timeline-item,
+    .project,
+    .opportunity {
+      border-radius: 0;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-top: 5px solid var(--accent);
+      box-shadow: 8px 8px 0 rgba(51,63,72,.08);
+    }
+    .card h3, .timeline-item h3, .project h3 { color: #000; }
+    .tag {
+      color: #fff;
+      background: var(--accent);
+      border-radius: 0;
+    }
+    .degree .year, .timeline-meta, .grant-card::before { color: var(--accent); }
+    .timeline::before { background: var(--accent); }
+    .timeline-item::before {
+      background: var(--accent);
+      border-radius: 0;
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+    .grant-card .amount { color: #000; }
+    .project { border-left: 7px solid var(--accent); box-shadow: 8px 8px 0 rgba(51,63,72,.08); }
+    .project-number {
+      color: #fff;
+      background: var(--accent);
+      border-radius: 0;
+      box-shadow: 6px 6px 0 #333F48;
+    }
+    .pill {
+      color: #333F48;
+      background: #f0f1f1;
+      border: 1px solid #c7c9ca;
+      border-radius: 0;
+    }
+    .publication-card a, .service-item a { color: var(--accent); }
+    .teaching-summary {
+      color: #3e1119;
+      background: var(--accent-soft);
+      border-left-color: var(--accent);
+      border-radius: 0;
+    }
+    .opportunity {
+      color: #fff;
+      background: #000;
+      border: 0;
+      border-top: 8px solid var(--accent);
+      box-shadow: 10px 10px 0 #333F48;
+    }
+    .opportunity .tag { color: #fff; background: var(--accent); }
+    .service-label { color: var(--accent); }
+
+    footer {
+      color: #d9dbdc;
+      background: #000;
+      border-top: 8px solid var(--accent);
+    }
+    footer a { color: #fff; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+    .personal-disclaimer { display: inline-block; margin-top: 7px; color: #fff; font-weight: 700; }
+
+    @media (max-width: 1040px) {
+      nav { background: #000; border: 1px solid #5d5d5d; border-top: 5px solid var(--accent); border-radius: 0; }
+    }
+    @media (max-width: 720px) {
+      .cau-utility .container { min-height: 42px; align-items: flex-start; flex-direction: column; gap: 1px; padding-block: 7px; }
+      .hero::before { right: -45px; width: 110px; }
+      .hero-panel { box-shadow: 10px 10px 0 rgba(0,0,0,.28); }
+    }
+
   </style>
 </head>
 <body>
+  <div class="cau-utility" role="note">
+    <div class="container">
+      <span>Personal faculty website</span>
+      <a href="https://www.cau.edu/" target="_blank" rel="noopener">Affiliated with Clark Atlanta University</a>
+    </div>
+  </div>
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <header>
@@ -677,7 +921,7 @@
   <footer>
     <div class="container footer-grid">
       <div><strong>© 2026 Dr. Kishor Datta Gupta</strong><br>Assistant Professor, Clark Atlanta University, Atlanta, GA</div>
-      <div class="source-note">This GitHub Pages profile uses information published on <a href="https://www.kishordgupta.com/" target="_blank" rel="noopener">kishordgupta.com</a> and the instructor-provided Computer Vision course syllabus.</div>
+      <div class="source-note">This GitHub Pages profile uses information published on <a href="https://www.kishordgupta.com/" target="_blank" rel="noopener">kishordgupta.com</a> and the instructor-provided Computer Vision course syllabus.<br><span class="personal-disclaimer">Personal faculty website; not an official Clark Atlanta University publication.</span></div>
     </div>
   </footer>
 
